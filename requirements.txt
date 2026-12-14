@@ -1,0 +1,6 @@
+nltk 
+spacy 
+tokenizers 
+sentencepiece 
+transformers 
+regex 
