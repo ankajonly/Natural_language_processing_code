@@ -3,4 +3,4 @@ spacy
 tokenizers 
 sentencepiece 
 transformers 
-regex 
+regex
